@@ -3,6 +3,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { FaTimes, FaVideo, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope } from "react-icons/fa";
 import {SocialNetworks} from "@/components";
+import { contacts } from "@/lib/contacts";
 //import mapImage from "@/assets/images/map.png";
 
 const Contacts = () => {
@@ -57,8 +58,8 @@ const Contacts = () => {
                         <FaPhoneAlt className="text-xl mt-1 text-white/80 hover:text-red-500 transition-transform group-hover:scale-105" />
                         <div>
                             <h3 className="text-xl font-semibold mb-2">Phone</h3>
-                            <a href="tel:+15551234567" className="text-gray-300 hover:underline">
-                                +(995) 557-78-88-81
+                            <a href={contacts.phoneHref} className="text-gray-300 hover:underline">
+                                {contacts.phoneDisplay}
                             </a>
                         </div>
                     </div>
@@ -67,8 +68,8 @@ const Contacts = () => {
                         <FaEnvelope className="text-xl mt-1 text-white/80 hover:text-red-500 transition-transform group-hover:scale-105" />
                         <div>
                             <h3 className="text-xl font-semibold mb-2">Email</h3>
-                            <a href="mailto:info@gladiusmartialarts.com" className="text-gray-300 hover:underline">
-                                gladiusjiujitsu@gmail.com
+                            <a href={contacts.emailHref} className="text-gray-300 hover:underline">
+                                {contacts.email}
                             </a>
                         </div>
                     </div>

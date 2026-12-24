@@ -1,3 +1,5 @@
+import { contacts } from '@/lib/contacts';
+
 type StructuredDataProps = {
   locale: string;
 };
@@ -41,8 +43,8 @@ export function StructuredData({ locale }: StructuredDataProps) {
     url: `${baseUrl}/${locale}`,
     logo: `${baseUrl}/logo.png`,
     image: `${baseUrl}/og-image.jpg`,
-    telephone: '+995555123456',
-    email: 'jiujitsugladius@gmail.com',
+    telephone: contacts.phone,
+    email: contacts.email,
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Pavle Aslanidi Street 21',
@@ -63,8 +65,8 @@ export function StructuredData({ locale }: StructuredDataProps) {
       },
     ],
     sameAs: [
-      'https://www.facebook.com/GladiusBrazilianJiuJitsu',
-      'https://www.instagram.com/gladius_bjj_tbilisi/',
+      contacts.facebookUrl,
+      contacts.instagramUrl,
     ],
     priceRange: '$$',
     sport: ['Brazilian Jiu-Jitsu', 'Krav Maga', 'MMA', 'Mixed Martial Arts'],

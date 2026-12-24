@@ -3,6 +3,7 @@ import {
     FaPhoneAlt
 } from "react-icons/fa";
 import { SocialNetworks } from '@/components';
+import { contacts } from '@/lib/contacts';
 
 const Footer = () => {
     return (
@@ -22,7 +23,7 @@ const Footer = () => {
                 <SocialNetworks />
 
                 {/* Button Call Now */}
-                <a href="tel:+995557788881" className="inline-flex items-center gap-2 bg-white text-black font-semibold px-5 py-2 rounded-full  hover:bg-red-500 hover:text-white transition">
+                <a href={contacts.phoneHref} className="inline-flex items-center gap-2 bg-white text-black font-semibold px-5 py-2 rounded-full  hover:bg-red-500 hover:text-white transition">
                     <span>Call Now</span>
                     <FaPhoneAlt className="text-sm" />
                 </a>
