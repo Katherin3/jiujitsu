@@ -2,10 +2,9 @@
 const phone = '+995557788881';
 const email = 'gladiusjiujitsu@gmail.com';
 
-// Full links, e.g. 'https://wa.me/<number>' and 'https://t.me/<username>'.
-// While a link is null, its button is not shown.
-const whatsappUrl: string | null = null;
-const telegramUrl: string | null = null;
+// Full links to the school's chats.
+const whatsappUrl = 'https://wa.me/995557788881';
+const telegramUrl = 'https://t.me/brazilianjiujitsugladius';
 
 export const contacts = {
   phone,
