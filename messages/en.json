@@ -107,6 +107,19 @@
       "title": "Krav Maga | Real Self-Defense for Real Situations",
       "description": "At Gladius, Krav Maga is not just a martial art — it is a modern self-defense system designed for real-life situations, extreme conditions, and high-stress environments where fast, effective, and intelligent reactions are critical.\n\nTraining is conducted by professional military and tactical Krav Maga instructors with real operational and combat experience. The program is designed for both women and men, helping students develop not only self-defense skills, but also confidence, mental resilience, awareness, and quick decision-making abilities.\n\nOur Krav Maga system is divided into two main directions:\n\n\uD83D\uDD39 Civilian Defensive Krav Maga — focused on realistic street self-defense, personal safety, protecting loved ones, conflict control, and escaping dangerous situations safely. The system is based on maximum effectiveness with minimum necessary damage.\n\n\uD83D\uDD39 Special & Tactical Krav Maga — an advanced tactical program for military personnel, security professionals, and representatives of special services. It includes tactical movement, operational response, combat scenarios, and specialized physical preparation. Offensive military Krav Maga is not taught to civilians unless they officially represent special units or security structures.\n\nGladius Krav Maga includes much more than self-defense techniques:\n\n• Professional punching and kicking techniques\n• Balance and coordination development\n• CrossFit and tactical physical conditioning\n• Endurance and speed training\n• Fast reaction and situational analysis\n• Mental toughness and stress management\n• Tactical and team-based training\n\nOur mission is to help every student become capable of protecting themselves while remaining calm, controlled, and confident under pressure.\n\nAt Gladius, Krav Maga means safety, strength, discipline, and readiness for real life."
     },
+    "Contacts": {
+        "title": "Contacts",
+        "intro": "Reach out or find us easily using the map and video instructions below.",
+        "mapLink": "Map",
+        "mapAlt": "Map location",
+        "howToGetThere": "How to get there",
+        "addressLabel": "Address",
+        "address": "21 Pavle Aslanidi St, Tbilisi, Georgia",
+        "phoneLabel": "Phone",
+        "emailLabel": "Email",
+        "closeVideo": "Close video",
+        "videoTitle": "How to find us"
+    },
     "Footer": {
         "address": "Pavle Aslanidi Street 21, Tbilisi, Georgia",
         "callUs": "Call us"
