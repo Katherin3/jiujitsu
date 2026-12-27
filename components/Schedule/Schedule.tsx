@@ -18,7 +18,7 @@ const ScheduleTable: React.FC = () => {
       </div>
       <div className="max-w-5xl mx-auto flex flex-col gap-6">
         <Image src="/schedule/1.jpg" width={1600} height={1200} alt={t("title")} className="w-full h-auto rounded" />
-        <Image src="/schedule/2.jpg" width={1600} height={1200} alt={t("title")} className="w-full h-auto rounded" />
+        <Image src="/schedule/kids-6-14.jpg" width={1600} height={1200} alt={t("title")} className="w-full h-auto rounded" />
         <Image src="/schedule/3.jpg" width={1600} height={1200} alt={t("title")} className="w-full h-auto rounded" />
       </div>
     </section>
