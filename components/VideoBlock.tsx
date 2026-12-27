@@ -40,7 +40,7 @@ const VideoBlock = () => {
             <button
                 onClick={toggleMute}
                 className="absolute bottom-6 right-6 z-20 bg-white/20 hover:bg-white/40 text-white p-3 rounded-full transition"
-                aria-label={isMuted ? "Unmute" : "Mute"}
+                aria-label={isMuted ? t("unmute") : t("mute")}
             >
                 {isMuted ? <FaVolumeMute size={24} /> : <FaVolumeUp size={24} />}
             </button>
@@ -61,7 +61,7 @@ const VideoBlock = () => {
                     {t("welcome")}
                 </p>
                 <div className="mt-10">
-                    <Link href="#about" className="inline-block text-white bg-white/10 hover:bg-white hover:text-black font-semibold uppercase rounded-full px-6 py-2 transition">
+                    <Link href="#about" aria-label={t("scrollDown")} className="inline-block text-white bg-white/10 hover:bg-white hover:text-black font-semibold uppercase rounded-full px-6 py-2 transition">
                         <FaAngleDown />
                     </Link>
                 </div>

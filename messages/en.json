@@ -42,7 +42,8 @@
         "schedule": "Schedule",
         "en": "English",
         "ru": "Russian",
-        "ka": "Georgian"
+        "ka": "Georgian",
+        "menu": "Menu"
     },
     "Schedule": {
         "mon": "Monday",
@@ -69,20 +70,36 @@
         "legend10": "Krav Maga 14+/18+ (Street Self-Defense)",
         "legend11": "Open Mat 14+/18+",
         "legend12": "Individual Training 6+, 14+, 18+",
-        "legend13": "Group for ages 3–5 (Pre Jiu-Jitsu)"
+        "legend13": "Group for ages 3–5 (Pre Jiu-Jitsu)",
+        "preTitle": "Pre Jiu-Jitsu | Ages 3–5",
+        "kidsTitle": "Kids Program | Ages 6–14",
+        "adultsTitle": "Adults Program | 14+ / 18+",
+        "group": "Group {name}",
+        "kravMaga": "Krav Maga",
+        "judo": "Judo",
+        "girls": "Girls only",
+        "beginners": "Beginners",
+        "advanced": "Advanced",
+        "openMat": "Open mat",
+        "individual": "Individual training",
+        "ages67": "Ages 6–7",
+        "twoGroups": "Two groups"
     },
     "VideoBlock": {
         "gladius": "GLADIUS",
         "welcome": "Japanese and Brazilian Jiu-Jitsu",
-        "videoError": "Your browser does not support HTML5 video. Please use a modern browser."
+        "videoError": "Your browser does not support HTML5 video. Please use a modern browser.",
+        "mute": "Turn sound off",
+        "unmute": "Turn sound on",
+        "scrollDown": "Scroll down"
     },
     "Classes": {
         "title": "Our Classes",
         "intro": "",
         "bjjKids": "Pre Jiu-Jitsu | Kids Group Ages 3–5",
-        "bjjAdults": "6-14 Year - Children's Program",
+        "bjjAdults": "Children's Program | Ages 6–14",
         "masterclass": "Private Training | Personalized Development for Maximum Results",
-        "bjjKidsDesc": "At Gladius, a special Pre Jiu-Jitsu  program has been created for children aged 3–5, where learning takes place through movement, games, and a positive environment.",
+        "bjjKidsDesc": "At Gladius, a special Pre Jiu-Jitsu program has been created for children aged 3–5, where learning takes place through movement, games, and a positive environment.",
         "bjjAdultsDesc": "For children aged 6–14, Gladius has developed a unique and comprehensive training program that combines Brazilian Jiu-Jitsu with GI & NO-GI, Krav Maga, Judo fundamentals, sports psychology, coordination, and balance development.",
         "masterclassDesc": "At Gladius, private training sessions are available for both children and adults in Brazilian Jiu-Jitsu (GI / NO-GI) and Krav Maga.",
         "bjjYangAdults": "Brazilian Jiu-Jitsu (GI / NO GI)",
@@ -93,10 +110,10 @@
     },
     "KidsProgram": {
         "title": "Pre Jiu-Jitsu | Kids Group Ages 3–5",
-        "description": "At Gladius, a special Pre Jiu-Jitsu  program has been created for children aged 3–5, where learning takes place through movement, games, and a positive environment.\n\nThe program is focused not only on physical development, but also on mental and emotional growth. Specially designed exercises improve motor skills, balance, coordination, concentration, and body control. At this age, particular attention is given to developing the harmonious cooperation of the brain’s left and right hemispheres, helping children improve quick thinking, focus, decision-making, and creativity.\n\nIn a safe and friendly environment, children are introduced to the basic elements of Jiu-Jitsu and Judo while also learning discipline, responsibility, listening skills, and positive behavior patterns.\n\nTraining sessions are conducted under the supervision of professional instructors, where every activity is designed to support the child’s physical, intellectual, and psychological development.\n\nThe mission of Gladius is to help children grow into healthy, confident, active, and disciplined individuals who can succeed both in sports and in life."
+        "description": "At Gladius, a special Pre Jiu-Jitsu program has been created for children aged 3–5, where learning takes place through movement, games, and a positive environment.\n\nThe program is focused not only on physical development, but also on mental and emotional growth. Specially designed exercises improve motor skills, balance, coordination, concentration, and body control. At this age, particular attention is given to developing the harmonious cooperation of the brain’s left and right hemispheres, helping children improve quick thinking, focus, decision-making, and creativity.\n\nIn a safe and friendly environment, children are introduced to the basic elements of Jiu-Jitsu and Judo while also learning discipline, responsibility, listening skills, and positive behavior patterns.\n\nTraining sessions are conducted under the supervision of professional instructors, where every activity is designed to support the child’s physical, intellectual, and psychological development.\n\nThe mission of Gladius is to help children grow into healthy, confident, active, and disciplined individuals who can succeed both in sports and in life."
     },
     "AdultsBjj": {
-        "title": "6-14 Year - Children's Program",
+        "title": "Children's Program | Ages 6–14",
         "description": "For children aged 6–14, Gladius has developed a unique and comprehensive training program that combines Brazilian Jiu-Jitsu with GI & NO-GI, Krav Maga, Judo fundamentals, sports psychology, coordination, and balance development.\n\nThe main goal of the program is not only to develop strong and technical athletes, but also to shape disciplined, confident, determined, and successful individuals. Training sessions are conducted under the supervision of professional instructors, sports psychologists, and physical development specialists, helping children develop leadership skills, teamwork, quick thinking and reaction, patience, emotional resilience, and a high level of discipline.\n\nThe mission of Gladius is to raise not only champions in sports, but strong individuals for life."
     },
     "bjjYangAdults": {
@@ -122,7 +139,9 @@
     },
     "Footer": {
         "address": "Pavle Aslanidi Street 21, Tbilisi, Georgia",
-        "callUs": "Call us"
+        "callUs": "Call us",
+        "name": "Gladius Fight Academy",
+        "disciplines": "BJJ • MMA • Krav Maga"
     },
     "PromoSections": {
         "promoTitleFree": "Free Training",
@@ -153,6 +172,17 @@
         "coach1Alt": "Founder & Head Coach - Club Gladius",
         "coach1Description": "Giorgi Oboladze is one of the pioneers of Brazilian Jiu-Jitsu in Georgia and one of the leading figures in the development of this sport in the country. He was the first to begin the systematic development of Brazilian Jiu-Jitsu in Georgia and founded a Brazilian Jiu-Jitsu academy in 2013. Since 2023, he has served as the President of the Georgian Brazilian Jiu-Jitsu National Federation and is one of the founders of the Georgian Jiu-Jitsu Tour (2022) — a platform that has played a significant role in establishing a professional and competitive Jiu-Jitsu environment in Georgia.\n\nIn 2013, Giorgi Oboladze founded Club Gladius, which today is recognized as one of the leading combat sports academies in Georgia. As the head coach, he has developed a high-level technical, physical, and mental training system based on discipline, strategy, and continuous improvement.\n\nGiorgi Oboladze holds a 6th Dan Black Belt in Japanese Jiu-Jitsu and is a World Champion in the same discipline, as well as the winner of numerous international tournaments. He is a professional Brazilian Jiu-Jitsu instructor, a professional instructor of the special Krav Maga program, and the author of implementing this system within the educational field. He has many years of experience in special physical preparation and tactical professional training.\n\nAlongside his sporting career, he serves as the Chief Specialist for Construction, Standardization, and Occupational Safety at SOCAR Georgia Gas nationwide. Giorgi Oboladze holds higher education degrees and is currently a doctoral candidate. His professional activity combines athletic achievements, instruction, and strategic leadership, making him one of the leading figures in combat sports in Georgia."
     },
+    "Gallery": {
+        "title": "Gallery",
+        "photoAlt": "GLADIUS — photo {number}",
+        "loading": "Loading photos…",
+        "empty": "No photos yet.",
+        "error": "The photos could not be loaded. Please try again.",
+        "open": "Open photo",
+        "close": "Close",
+        "previous": "Previous photo",
+        "next": "Next photo"
+    },
     "NotFound": {
         "title": "Page Not Found",
         "description": "The page you are looking for does not exist or has been moved.",
@@ -161,7 +191,7 @@
     "Facility": {
         "title": "Our Space",
         "subtitle": "Gladius Academy was founded on September 30, 2013, and today represents one of the largest, most successful, and dynamically developing martial arts centers in Georgia. The founder and head coach of the academy is Giorgi Oboladze — President of the Georgian Brazilian Jiu-Jitsu National Federation, holder of a 6th Dan in Japanese Jiu-Jitsu, and a professional Krav Maga instructor.\n\nGladius Academy is a space where sport goes beyond physical training and becomes a way of life. Here, discipline, character, responsibility, and a winning mentality are developed. The academy brings together various martial arts disciplines: Brazilian Jiu-Jitsu, Krav Maga (street self-defense), Japanese Jiu-Jitsu, Judo, and MMA, providing comprehensive development for both professional athletes and beginners.\n\nSpecial attention is dedicated to children’s development. The academy operates groups for children aged 3–5 called “Pre Jiu-Jitsu,” where children learn discipline, order, motor skills, coordination, harmonious physical and mental development, as well as the basics of sports psychology. In the 6–14 age groups, the focus is placed on discipline, psychological resilience, responsibility, and teamwork. The main mission of Gladius Academy is not only to raise strong athletes, but also to shape strong, disciplined, and successful citizens.\n\nSince 2013, the academy has trained hundreds of athletes and today stands as one of the largest academies in Georgia by number of students. Highly qualified instructors from different countries — Georgia, Brazil, Spain, Argentina, and Azerbaijan — are involved in the training process, creating a unique international environment. All training sessions are conducted in three languages: Georgian, English, and Russian.\n\nThe philosophy of the academy is based on the holistic development of the individual — the unity of physical, mental, and psychological growth. Special attention is given to sports psychology, motor skill development, balance, and coordination — the foundations that determine both athletic and life success.\n\nGladius Academy actively cooperates with Georgian universities, schools, and various organizations in order to promote a healthy lifestyle and encourage youth involvement in sports. The academy systematically participates in sports and social projects organized by both the public and private sectors, making an important contribution to the development of society.\n\nToday, Gladius Academy represents not only a sports center, but also a powerful platform for shaping the next generation — a place where leaders grow, character is built, and champions are born.\n\nGladius Academy — the largest, strongest, and most result-oriented martial arts space in Georgia.",
-        "heroAlt": "Training mats and facility overview",
+        "heroAlt": "GLADIUS training hall",
         "matAreaTitle": "Mat Area",
         "matAreaDesc": "Clean, spacious mats with regular disinfection and enough room for both classes and sparring.",
         "changingRoomsTitle": "Changing Rooms",
