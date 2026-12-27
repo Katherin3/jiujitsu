@@ -26,10 +26,11 @@ const VideoBlock = () => {
                 muted
                 loop
                 playsInline
+                poster="/videos/home-bg-poster.jpg"
                 className="absolute inset-0 w-full h-full object-cover z-0"
             >
                 <source
-                    src="/videos/vide_bg_main_2.mp4"
+                    src="/videos/home-bg.mp4"
                     type="video/mp4"
                 />
             </video>

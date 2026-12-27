@@ -18,9 +18,9 @@ const About = () => {
             
           </p>
           <div className="flex gap-6 items-center">
-            <Image src="/image (2).jpg" width={160} height={160} alt="BJJNF" className="w-40 h-auto" />
-            <Image src="/image (5).png" width={160} height={160} alt="JJIF" className="w-40 h-auto" />
-            <Image src="/logo-ibjjf.svg" width={160} height={160} alt="IBJJF" className="w-40 h-auto" />
+            <Image src="/image (2).jpg" width={160} height={160} alt="BJJNF" className="w-40 min-w-0 h-auto" />
+            <Image src="/image (5).png" width={160} height={160} alt="JJIF" className="w-40 min-w-0 h-auto" />
+            <Image src="/logo-ibjjf.svg" width={160} height={160} alt="IBJJF" className="w-40 min-w-0 h-auto" />
           </div>
         </div>
 
