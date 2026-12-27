@@ -164,7 +164,7 @@ const MainHeader: React.FC<MainHeaderProps> = memo((props: MainHeaderProps) => {
             <div className="relative flex items-center space-x-4 md:mr-10">
                 {dropDownMenu}
                 {/* Mobile Menu Button */}
-                <button ref={menuButtonRef} title="Menu" className="hidden max-[950px]:flex text-white text-2xl p-2 border border-white rounded-lg" onClick={() => setMenuOpen(!menuOpen)}>
+                <button ref={menuButtonRef} title={t('menu')} className="hidden max-[950px]:flex text-white text-2xl p-2 border border-white rounded-lg" onClick={() => setMenuOpen(!menuOpen)}>
                     <FaBars />
                 </button>
             </div>

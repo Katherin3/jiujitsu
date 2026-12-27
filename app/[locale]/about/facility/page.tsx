@@ -40,7 +40,7 @@ export default function OurFacilityPage({
       <div className="relative w-full h-72 sm:h-96 lg:h-[700px] overflow-hidden rounded-2xl border border-gray-700">
           <Image
             src="/gallery/6.jpg"
-            alt="Facility"
+            alt={t('heroAlt')}
             fill
             sizes="100vw"
             className="object-cover object-center"
