@@ -51,11 +51,7 @@ export function StructuredData({ locale }: StructuredDataProps) {
       addressLocality: 'Tbilisi',
       addressCountry: 'GE',
     },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 41.7151,
-      longitude: 44.8271,
-    },
+    hasMap: 'https://maps.google.com/maps?cid=14711010712656551291',
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',

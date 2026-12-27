@@ -14,6 +14,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t('teamTitle'),
     description: t('teamDescription'),
+    // Placeholder people: keep this page out of Google until it has real ones.
+    robots: { index: false, follow: true },
     alternates: {
       canonical: `${baseUrl}/${locale}/about/team`,
     },

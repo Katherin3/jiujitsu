@@ -14,11 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     { path: '', priority: 1.0, changeFrequency: 'weekly' as const },
     { path: '/about/facility', priority: 0.8, changeFrequency: 'monthly' as const },
-    { path: '/about/team', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/about/coaches', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/classes', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/adults-bjj', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/yang-adults-bjj', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/kids-program', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/krav-maga', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/masterclass', priority: 0.7, changeFrequency: 'monthly' as const },
     { path: '/schedule', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/gallery', priority: 0.6, changeFrequency: 'weekly' as const },
