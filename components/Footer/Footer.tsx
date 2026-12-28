@@ -15,7 +15,7 @@ const Footer = () => {
                     <Image src="/logo.png" alt="Gladius Jiu-Jitsu Logo" width={60} height={60} />
                     <address className="text-sm text-gray-300">
                         <div className="font-semibold text-white">Gladius Fight Academy BJJ • MMA • Krav Maga Tbilisi</div>
-                        <a href="https://maps.app.goo.gl/rv7UvDRUg6bKnkhd8" target="_blank" rel="noopener noreferrer">21 Pavle Aslanidi St, Tbilisi</a>
+                        <a href="https://maps.app.goo.gl/rv7UvDRUg6bKnkhd8" target="_blank" rel="noopener noreferrer">19/21 Pavle Aslanidi St, Tbilisi</a>
                     </address>
                 </div>
 

@@ -1,7 +1,31 @@
 {
+    "Grappling": {
+        "title": "Grappling in Tbilisi",
+        "intro": "At Gladius, grappling is taught as the No-Gi side of Brazilian Jiu-Jitsu: you train without the kimono. Beginners and experienced athletes are both welcome. The first class is free.",
+        "whatTitle": "What is grappling?",
+        "whatText": "Grappling is a combat sport without strikes. The aim is to take your opponent down, control them on the ground and finish with a joint lock or a choke. It brings together techniques from Brazilian Jiu-Jitsu, Judo and wrestling.",
+        "giTitle": "How is it different from training in the gi?",
+        "giText": "In the gi you can grip the jacket and belt, so the fight is slower and more technical. In grappling (No-Gi) you wear a rashguard and shorts, gripping clothing is not allowed and the pace is faster. At Gladius you train both.",
+        "whoTitle": "Who is it for?",
+        "whoText": "• Beginners: no previous training needed\n• 14+ and 18+ groups\n• Children from age 6, as part of the kids program\n• Judoka and wrestlers who want a stronger ground game",
+        "placeTitle": "Where and when",
+        "placeText": "Classes take place at 19/21 Pavle Aslanidi St, Tbilisi. We teach in Georgian, English and Russian, and visitors are welcome. See the schedule page for days and times.",
+        "faqTitle": "Common questions",
+        "q1": "Do I need experience?",
+        "a1": "No. We have a separate beginner group and start from the basics.",
+        "q2": "What should I wear to my first class?",
+        "a2": "A T-shirt and sports shorts without zips or pockets are enough. You do not need a gi for grappling.",
+        "q3": "How much is the first class?",
+        "a3": "The first trial class is free. Call or message us to book.",
+        "q4": "Are BJJ, Jiu-Jitsu and grappling the same thing?",
+        "a4": "BJJ is short for Brazilian Jiu-Jitsu, and people also write it as jiu jitsu or jujitsu. Grappling is a wider word for wrestling-style sports. In our gym it means No-Gi BJJ.",
+        "ctaTrial": "Book a free class",
+        "ctaSchedule": "See the schedule",
+        "ctaBjj": "Adult Jiu-Jitsu"
+    },
     "Metadata": {
-        "metaTitle": "GLADIUS - Brazilian Jiu-Jitsu School in Tbilisi",
-        "metaDescription": "GLADIUS is a martial arts school in Tbilisi, Georgia specializing in Brazilian Jiu-Jitsu, Krav Maga, and MMA for all ages and skill levels.",
+        "metaTitle": "GLADIUS - Brazilian Jiu-Jitsu in Tbilisi",
+        "metaDescription": "GLADIUS is a Brazilian Jiu-Jitsu (BJJ) and grappling academy in Tbilisi, Georgia, open since 2013. Classes for kids and adults, Krav Maga and Judo. First class is free.",
         "keywords": "Brazilian Jiu-Jitsu, BJJ, Tbilisi, Georgia, martial arts, Krav Maga, MMA, self-defense, kids martial arts, adult BJJ, jiu-jitsu classes"
     },
     "PageMeta": {
@@ -10,7 +34,7 @@
         "scheduleTitle": "Class Schedule in Tbilisi",
         "scheduleDescription": "View the weekly training schedule at GLADIUS BJJ school in Tbilisi. Classes available 7 days a week for all ages.",
         "contactsTitle": "Contacts and Address in Tbilisi",
-        "contactsDescription": "Get in touch with GLADIUS martial arts school in Tbilisi. Visit us at Pavle Aslanidi Street 21 or call for a free trial class.",
+        "contactsDescription": "Get in touch with GLADIUS martial arts school in Tbilisi. Visit us at Pavle Aslanidi Street 19/21 or call for a free trial class.",
         "galleryTitle": "Photo Gallery",
         "galleryDescription": "Browse photos from GLADIUS BJJ training sessions, competitions, and events in Tbilisi, Georgia.",
         "coachesTitle": "BJJ and Krav Maga Coaches in Tbilisi",
@@ -20,11 +44,13 @@
         "teamTitle": "Our Team",
         "teamDescription": "Meet the GLADIUS team - dedicated athletes and instructors building Georgia's strongest martial arts community.",
         "adultsBjjTitle": "Kids Brazilian Jiu-Jitsu in Tbilisi, Ages 6+",
-        "adultsBjjDescription": "Brazilian Jiu-Jitsu classes for children from age 6 at GLADIUS in Tbilisi, 21 Pavle Aslanidi Street.",
+        "adultsBjjDescription": "Brazilian Jiu-Jitsu classes for children from age 6 at GLADIUS in Tbilisi, 19/21 Pavle Aslanidi Street.",
         "kidsProgramTitle": "Jiu-Jitsu for Kids Ages 3-5 in Tbilisi",
-        "kidsProgramDescription": "Jiu-Jitsu group for children ages 3-5 at GLADIUS in Tbilisi, 21 Pavle Aslanidi Street.",
+        "kidsProgramDescription": "Jiu-Jitsu group for children ages 3-5 at GLADIUS in Tbilisi, 19/21 Pavle Aslanidi Street.",
         "masterclassTitle": "Masterclasses & Corporate Training",
         "masterclassDescription": "Book professional Krav Maga and BJJ masterclasses for organizations, security services, and corporate teams at GLADIUS.",
+        "grapplingTitle": "Grappling in Tbilisi (No-Gi Jiu-Jitsu)",
+        "grapplingDescription": "Grappling and No-Gi BJJ classes in Tbilisi at GLADIUS, for beginners and experienced athletes, kids and adults. First class is free. 19/21 Pavle Aslanidi St.",
         "yangAdultsBjjTitle": "Adult Brazilian Jiu-Jitsu in Tbilisi (GI / NO GI)",
         "yangAdultsBjjDescription": "Train Brazilian Jiu-Jitsu (Gi and No-Gi) for adults at GLADIUS in Tbilisi. Learn from world champions in a truly international environment.",
         "kravMagaTitle": "Krav Maga and Self-Defense in Tbilisi",
@@ -73,7 +99,7 @@
     },
     "VideoBlock": {
         "gladius": "GLADIUS",
-        "welcome": "Japanese and Brazilian Jiu-Jitsu",
+        "welcome": "Brazilian Jiu-Jitsu in Tbilisi",
         "videoError": "Your browser does not support HTML5 video. Please use a modern browser."
     },
     "Classes": {
@@ -87,6 +113,9 @@
         "masterclassDesc": "At Gladius, private training sessions are available for both children and adults in Brazilian Jiu-Jitsu (GI / NO-GI) and Krav Maga.",
         "bjjYangAdults": "Brazilian Jiu-Jitsu (GI / NO GI)",
         "bjjYangAdultsDesc": "Gladius is one of the largest and most international Brazilian Jiu-Jitsu academies in Georgia. Founded in 2013, it became the first academy in the country to professionally develop and systematically teach Brazilian Jiu-Jitsu.",
+        "grappling": "Grappling | No-Gi Jiu-Jitsu",
+        "grapplingDesc": "Grappling at Gladius is wrestling without the gi: takedowns, control on the ground, joint locks and chokes. Groups for beginners and experienced athletes.",
+        "programs": "Choose your program",
         "kravMaga": "Krav Maga | Real Self-Defense for Real Situations",
         "kravMagaDesc": "At Gladius, Krav Maga is not just a martial art — it is a modern self-defense system designed for real-life situations, extreme conditions, and high-stress environments where fast, effective, and intelligent reactions are critical.",
         "readMore": "Learn more"
@@ -114,14 +143,14 @@
         "mapAlt": "Map location",
         "howToGetThere": "How to get there",
         "addressLabel": "Address",
-        "address": "21 Pavle Aslanidi St, Tbilisi, Georgia",
+        "address": "19/21 Pavle Aslanidi St, Tbilisi, Georgia",
         "phoneLabel": "Phone",
         "emailLabel": "Email",
         "closeVideo": "Close video",
         "videoTitle": "How to find us"
     },
     "Footer": {
-        "address": "Pavle Aslanidi Street 21, Tbilisi, Georgia",
+        "address": "Pavle Aslanidi Street 19/21, Tbilisi, Georgia",
         "callUs": "Call us"
     },
     "PromoSections": {

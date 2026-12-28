@@ -54,12 +54,10 @@ const VideoBlock = () => {
                     alt="Gladius"
                     priority
                 />
-                <h1 className="text-4xl md:text-6xl font-bold uppercase">
-                    {t("gladius")}
+                <h1 className="uppercase">
+                    <span className="block text-4xl md:text-6xl font-bold">{t("gladius")}</span>{" "}
+                    <span className="block text-xl md:text-4xl mt-4">{t("welcome")}</span>
                 </h1>
-                <p className="text-xl md:text-5xl mt-4 uppercase">
-                    {t("welcome")}
-                </p>
                 <div className="mt-10">
                     <Link href="#about" className="inline-block text-white bg-white/10 hover:bg-white hover:text-black font-semibold uppercase rounded-full px-6 py-2 transition">
                         <FaAngleDown />

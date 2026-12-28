@@ -1,7 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
 import { use } from "react";
 import { routing } from "@/i18n/routing";
-import { PromoSections, About, VideoBlock} from "@/components";
+import { PromoSections, ProgramLinks, About, VideoBlock} from "@/components";
 
 
 export function generateStaticParams() {
@@ -19,6 +19,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
     <>
       <VideoBlock />
       <About />
+      <ProgramLinks />
       <PromoSections />
     </>
   );
