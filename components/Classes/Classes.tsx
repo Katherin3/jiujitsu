@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import ClassItem from "./ClassItem";
 
-const classList = [
+export const classList = [
     {
         titleKey: "bjjKids",
         descKey: "bjjKidsDesc",
@@ -19,6 +19,12 @@ const classList = [
         descKey: "bjjYangAdultsDesc",
         image: "/image (2).png",
         link: "/yang-adults-bjj",
+    },
+    {
+        titleKey: "grappling",
+        descKey: "grapplingDesc",
+        image: "/gallery/6.jpg",
+        link: "/grappling",
     },
     {
         titleKey: "kravMaga",

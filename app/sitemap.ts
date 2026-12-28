@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/classes', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/adults-bjj', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/yang-adults-bjj', priority: 0.8, changeFrequency: 'monthly' as const },
+    { path: '/grappling', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/kids-program', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/krav-maga', priority: 0.8, changeFrequency: 'monthly' as const },
     { path: '/masterclass', priority: 0.7, changeFrequency: 'monthly' as const },

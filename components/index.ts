@@ -2,6 +2,7 @@ export { default as About } from './About';
 export { default as Classes } from './Classes/Classes';
 export { default as Contacts } from './Contacts';
 export { default as GalleryWithSidebar } from './PhotoGallery/PhotoGallery';
+export { default as ProgramLinks } from './Classes/ProgramLinks';
 export { default as PromoSections } from './PromoSections';
 export { default as VideoBlock } from './VideoBlock';
 export { default as Schedule } from './Schedule/Schedule';

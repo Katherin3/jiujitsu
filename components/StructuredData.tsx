@@ -18,17 +18,17 @@ export function StructuredData({ locale }: StructuredDataProps) {
     en: {
       name: 'GLADIUS - Brazilian Jiu-Jitsu School',
       description: 'GLADIUS is a martial arts school in Tbilisi, Georgia specializing in Brazilian Jiu-Jitsu, Krav Maga, and MMA for all ages and skill levels.',
-      address: 'Pavle Aslanidi Street 21, Tbilisi, Georgia',
+      address: 'Pavle Aslanidi Street 19/21, Tbilisi, Georgia',
     },
     ka: {
       name: 'GLADIUS - ბრაზილიური ჯიუ-ჯიცუს სკოლა',
       description: 'GLADIUS არის საბრძოლო ხელოვნების სკოლა თბილისში, რომელიც სპეციალიზირებულია ბრაზილიურ ჯიუ-ჯიცუში, კრავ მაგაში და MMA-ში.',
-      address: 'პავლე ასლანიდის ქუჩა 21, თბილისი, საქართველო',
+      address: 'პავლე ასლანიდის ქუჩა 19/21, თბილისი, საქართველო',
     },
     ru: {
       name: 'GLADIUS - Школа бразильского джиу-джитсу',
       description: 'GLADIUS - школа боевых искусств в Тбилиси, Грузия, специализирующаяся на бразильском джиу-джитсу, крав-мага и ММА.',
-      address: 'улица Павла Асланиди 21, Тбилиси, Грузия',
+      address: 'улица Павла Асланиди 19/21, Тбилиси, Грузия',
     },
   };
 
@@ -47,7 +47,7 @@ export function StructuredData({ locale }: StructuredDataProps) {
     email: contacts.email,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Pavle Aslanidi Street 21',
+      streetAddress: 'Pavle Aslanidi Street 19/21',
       addressLocality: 'Tbilisi',
       addressCountry: 'GE',
     },
@@ -71,7 +71,7 @@ export function StructuredData({ locale }: StructuredDataProps) {
       contacts.instagramUrl,
     ],
     priceRange: '$$',
-    sport: ['Brazilian Jiu-Jitsu', 'Krav Maga', 'MMA', 'Mixed Martial Arts'],
+    sport: ['Brazilian Jiu-Jitsu', 'Grappling', 'Krav Maga', 'MMA', 'Mixed Martial Arts'],
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Kids Classes', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Adult Classes', value: true },
